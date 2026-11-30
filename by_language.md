@@ -1,6 +1,6 @@
 # r/coolgithubprojects — Top by Language Flair
 
-## OTHER (22453 posts)
+## OTHER (22591 posts)
 
 - **[I built a free and open-source alternative to proprietary piano-learning software](https://i.redd.it/t5zjmw1davyh1.png)**  
    score `1222` · comments `76` · `2026-10-31` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1xklaxs/i_built_a_free_and_opensource_alternative_to/)
@@ -59,6 +59,9 @@
 - **[xyOps just crossed 5,000 GitHub stars. Thank you!](https://i.redd.it/n1i512r89elh1.png)**  
    score `401` · comments `28` · `2026-08-24` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1vxgqwd/xyops_just_crossed_5000_github_stars_thank_you/)
 
+- **[I made an Encarta-style encyclopedia app that works offline](https://www.reddit.com/gallery/1y2xh5n)**  
+   score `392` · comments `47` · `2026-11-22` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1y2xh5n/i_made_an_encartastyle_encyclopedia_app_that/)
+
 - **[I updated my GitHub profile!](https://www.reddit.com/gallery/1scedk0)** `OTHER`  
    score `386` · comments `24` · `2026-04-04` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1scedk0/i_updated_my_github_profile/)
 
@@ -73,9 +76,6 @@
 
 - **[I got tired of paid or fake "PC optimizers", so I built a free forever open-source one](https://i.redd.it/byumbsds1l2i1.png)**  
    score `360` · comments `205` · `2026-11-19` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1y0ba7u/i_got_tired_of_paid_or_fake_pc_optimizers_so_i/)
-
-- **[My grandfather spent 20 years writing an astrology program in GFA BASIC on the Atari ST. I ported it to C++ so it runs again.](https://github.com/horcom-rr/HORCOM)**  
-   score `356` · comments `15` · `2026-11-18` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1xzj5k2/my_grandfather_spent_20_years_writing_an/)
 
 
 ## PYTHON (4152 posts)

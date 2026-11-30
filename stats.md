@@ -1,8 +1,8 @@
 # r/coolgithubprojects — Archive Stats
 
-- Total posts: **36452**
-- Unique GitHub repos: **18429**
-- Date range: 2014-04-21 → 2026-11-29
+- Total posts: **36590**
+- Unique GitHub repos: **18478**
+- Date range: 2014-04-21 → 2026-11-30
 
 ## Posts per Year
 
@@ -20,13 +20,13 @@
 | 2023 | 1768 |
 | 2024 | 1502 |
 | 2025 | 3208 |
-| 2026 | 14396 |
+| 2026 | 14534 |
 
 ## Top Language Flairs
 
 | Flair | Posts |
 |---|---|
-| — | 19215 |
+| — | 19353 |
 | PYTHON | 4152 |
 | OTHER | 3238 |
 | JAVASCRIPT | 2726 |
