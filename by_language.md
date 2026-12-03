@@ -1,6 +1,6 @@
 # r/coolgithubprojects — Top by Language Flair
 
-## OTHER (22722 posts)
+## OTHER (22846 posts)
 
 - **[I built a free and open-source alternative to proprietary piano-learning software](https://i.redd.it/t5zjmw1davyh1.png)**  
    score `1222` · comments `76` · `2026-10-31` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1xklaxs/i_built_a_free_and_opensource_alternative_to/)
@@ -56,6 +56,9 @@
 - **[I built Musike: a free, open-source music player on YouTube's catalog with no ads, no account and no subscription](https://www.reddit.com/gallery/1x74ygg)**  
    score `452` · comments `118` · `2026-10-16` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1x74ygg/i_built_musike_a_free_opensource_music_player_on/)
 
+- **[Liquid glass in rust](https://www.reddit.com/gallery/1y5lwr6)**  
+   score `407` · comments `46` · `2026-11-25` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1y5lwr6/liquid_glass_in_rust/)
+
 - **[xyOps just crossed 5,000 GitHub stars. Thank you!](https://i.redd.it/n1i512r89elh1.png)**  
    score `401` · comments `28` · `2026-08-24` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1vxgqwd/xyops_just_crossed_5000_github_stars_thank_you/)
 
@@ -73,9 +76,6 @@
 
 - **[I built a self-hosted intelligence terminal — 26 global data sources + an AI analyst](https://i.redd.it/dmy29cyzwyog1.png)** `OTHER`  
    score `368` · comments `56` · `2026-03-14` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1rtdonf/i_built_a_selfhosted_intelligence_terminal_26/)
-
-- **[I got tired of paid or fake "PC optimizers", so I built a free forever open-source one](https://i.redd.it/byumbsds1l2i1.png)**  
-   score `360` · comments `205` · `2026-11-19` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1y0ba7u/i_got_tired_of_paid_or_fake_pc_optimizers_so_i/)
 
 
 ## PYTHON (4152 posts)
