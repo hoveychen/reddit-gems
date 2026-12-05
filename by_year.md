@@ -1116,7 +1116,7 @@
    score `17` · comments `5` · `2025-06-11` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1l8ytsr/congressmcp_an_mcp_server_to_interact_with/)
 
 
-## 2026 (14888 posts)
+## 2026 (15033 posts)
 
 - **[I built a free and open-source alternative to proprietary piano-learning software](https://i.redd.it/t5zjmw1davyh1.png)**  
    score `1222` · comments `76` · `2026-10-31` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1xklaxs/i_built_a_free_and_opensource_alternative_to/)
@@ -1138,6 +1138,9 @@
 
 - **[Meet rust-anything, I rewrote apps in Rust, got 20x faster, and didn't break a single thing.](https://i.redd.it/bdwn709xd52i1.png)**  
    score `762` · comments `65` · `2026-11-17` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1xygs6n/meet_rustanything_i_rewrote_apps_in_rust_got_20x/)
+
+- **[Manga Downloader: download manga and comics from 580+ sites into CBZ, CBR or EPUB (Go CLI + desktop app)](https://www.reddit.com/gallery/1y7a3qk)**  
+   score `639` · comments `51` · `2026-11-28` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1y7a3qk/manga_downloader_download_manga_and_comics_from/)
 
 - **[My flight finder hit 1.3k github stars.](https://www.reddit.com/gallery/1unyo4a)**  
    score `607` · comments `130` · `2026-07-05` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1unyo4a/my_flight_finder_hit_13k_github_stars/)
@@ -1183,9 +1186,6 @@
 
 - **[I updated my GitHub profile!](https://www.reddit.com/gallery/1scedk0)** `OTHER`  
    score `386` · comments `24` · `2026-04-04` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1scedk0/i_updated_my_github_profile/)
-
-- **[Manga Downloader: download manga and comics from 580+ sites into CBZ, CBR or EPUB (Go CLI + desktop app)](https://www.reddit.com/gallery/1y7a3qk)**  
-   score `375` · comments `29` · `2026-11-28` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1y7a3qk/manga_downloader_download_manga_and_comics_from/)
 
 - **[My open source project hit 5.2k stars and ~80k PyPI downloads, and it's the reason I quit my job](https://i.redd.it/nryrea2nmyih1.gif)**  
    score `369` · comments `42` · `2026-08-12` · [reddit](https://reddit.com/r/coolgithubprojects/comments/1vmgubd/my_open_source_project_hit_52k_stars_and_80k_pypi/)
